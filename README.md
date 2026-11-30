@@ -45,6 +45,7 @@ Cross-references like "section 5.4" refer to the numbered headings in these file
 | [24-wine-proton-facts.md](docs/24-wine-proton-facts.md) | Wine/Proton/vkd3d-proton behaviours that changed our design. |
 | [25-open-questions.md](docs/25-open-questions.md) | What we still don't know. |
 | [34-public-references.md](docs/34-public-references.md) | 138 public sources (D3D12 spec, vkd3d-proton, Vulkan, NVIDIA/AMD tools, Wine/Proton, streaming, pipelines, pacing, memory), each link checked, with a note on why it mattered. |
+| [40-uma-on-windows.md](docs/40-uma-on-windows.md) | Integrated and shared-memory (UMA) GPUs on Windows: detecting UMA, adapter choice on hybrid laptops, budgets, heaps, commit limit, what to log. Marks what we tested and what is general driver behaviour. |
 
 ## Deep dives (history, in detail)
 | Document | What it is |
