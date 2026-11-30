@@ -1,5 +1,12 @@
 # 40. UMA (integrated and shared-memory GPUs) on Windows: what we know and the usual traps
 
+> **This is an add-on for UMA machines only.** The main write-up is about the usual PC: system RAM plus a discrete GPU with its own VRAM, which is what all our Windows test machines had. For that case, read:
+> - [section 1](01-memory-model-gap.md): the console's one pool against separate CPU and GPU address spaces, the heap types (DEFAULT VRAM, UPLOAD system memory, GPU_UPLOAD Resizable BAR), and the RAM -> upload -> VRAM path;
+> - [section 3.3](03-gpu-resources.md): where title-mapped buffers go (GPU_UPLOAD VRAM if available, otherwise write-combined system memory);
+> - [section 5](05-exact-staging.md): getting texture bytes from system RAM into VRAM exactly, before each submission;
+> - [section 8.3](08-lifetime-device-loss.md): the VRAM budget guard, which falls back to system memory under pressure, and [section 8.5](08-lifetime-device-loss.md): the commit limit;
+> - [section 33](33-shared-core-findings.md): which memory number you are reading.
+
 Notes for translator and port authors whose game misbehaves on integrated GPUs and APUs. Each point says where it comes from:
 - **[ours, tested]**: measured on our machines;
 - **[ours, code]**: what our own loader does, read from its source but not tested on a Windows UMA machine;
